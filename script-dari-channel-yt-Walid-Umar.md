@@ -8,6 +8,8 @@ Download file iso di [https://wiki.centos.org/Download](https://wiki.centos.org/
 
 `service httpd stop` untuk memberhentikan web server
 
+setting firewall untuk bisa akses ke web server, `firewall-cmd --add-service=http --permanent` dan `firewall-cmd --add-service=https --permanent`, kemudian restart firewall dengan perintah `systemctl restart firewalld`
+
 # #2 yum, manajemen paket instalasi
 
 `yum update`
