@@ -22,5 +22,5 @@ setting firewall untuk bisa akses ke web server, `firewall-cmd --add-service=htt
 
 `nano /etc/ssh/sshd_config` untuk mengatur pengaturan ssh
 
-untuk membatasi user untuk masuk ke server menggunakan ssh, gunakan `AllowUsers user1 user2 root`
+untuk membatasi user untuk masuk ke server menggunakan ssh, gunakan `AllowUsers user1 user2 root` , kemudian restart ssh dengan perintah `service sshd restart` atau `/bin/systemctl restart sshd.service`
 
