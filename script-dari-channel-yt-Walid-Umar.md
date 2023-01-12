@@ -1,0 +1,24 @@
+# #1 Instalasi
+
+Download file iso di [https://wiki.centos.org/Download](https://wiki.centos.org/Download)
+
+`service httpd start` untuk menjalankan web server
+
+`service httpd restart` untuk memuat ulang web server
+
+`service httpd stop` untuk memberhentikan web server
+
+# #2 yum, manajemen paket instalasi
+
+`yum update`
+
+`yum list nama_package`
+
+`yup install nama_package`
+
+#3 Konfigurasi IP Address dan SSH
+
+`nano /etc/ssh/sshd_config` untuk mengatur pengaturan ssh
+
+untuk membatasi user untuk masuk ke server menggunakan ssh, gunakan `AllowUsers user1 user2 root`
+
