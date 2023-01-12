@@ -24,3 +24,23 @@ setting firewall untuk bisa akses ke web server, `firewall-cmd --add-service=htt
 
 untuk membatasi user untuk masuk ke server menggunakan ssh, gunakan `AllowUsers user1 user2 root` , kemudian restart ssh dengan perintah `service sshd restart` atau `/bin/systemctl restart sshd.service`
 
+`#4 Konfigurasi Layanan DHCP Server`
+
+Skip
+
+# #5 Konfigurasi Layanan DNS Server
+
+perlu package tambahan, `yum install bind bind-utils`
+
+Setting di `nano /etc/named.conf`
+
+.....
+
+`nano /var/named/forward.ihsanhaaa`
+
+.....
+
+`cp /var/named/forward.ihsanhaaa /var/named/reverse.ihsanhaaa`
+
+....
+
